@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="name desc">
+  <title id="name">Sofiane Belhia — Full-stack developer</title>
+  <desc id="desc">A pulse travels along a heartbeat trace into a pair of code brackets.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="0.5">
+      <stop stop-color="#08172d"/>
+      <stop offset=".57" stop-color="#0d1935"/>
+      <stop offset="1" stop-color="#181638"/>
+    </linearGradient>
+    <radialGradient id="aqua">
+      <stop stop-color="#007d8c" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#007d8c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigo">
+      <stop stop-color="#5334b3" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#5334b3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#2ee7c5" stop-opacity="0"/>
+      <stop offset=".15" stop-color="#32eac9"/>
+      <stop offset=".5" stop-color="#42d9fa"/>
+      <stop offset="1" stop-color="#a899ff"/>
+    </linearGradient>
+    <linearGradient id="code">
+      <stop stop-color="#71dcff"/>
+      <stop offset=".55" stop-color="#a99bff"/>
+      <stop offset="1" stop-color="#d4b2ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#abbdfc" opacity=".24"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1080" height="240" rx="22"/></clipPath>
+    <filter id="blur" x="-25%" y="-55%" width="150%" height="210%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="trace" pathLength="1000" d="M498 128 H579 Q589 128 598 116 Q607 104 616 116 Q624 128 633 128 H652 L669 148 L694 47 L718 191 L740 108 L754 128 H770 C784 128 788 98 808 98 C828 98 832 128 847 128 H873"/>
+    <path id="brackets" d="M924 88 L888 122 L924 156 M973 69 L944 175 M991 88 L1027 122 L991 156"/>
+  </defs>
+  <style>
+    .signal { stroke-dasharray: 92 1140; stroke-dashoffset: 100; opacity: 0; }
+    @media all {
+      .signal { animation: sweep 4.2s linear infinite; }
+      .echo { animation: echo 4.2s ease-out infinite; transform-origin: 66px 75px; }
+      .highlight { animation: bloom 4.2s ease-in-out infinite; }
+      @keyframes sweep {
+        0% { stroke-dashoffset: 100; opacity: 0; }
+        12% { opacity: 1; }
+        66% { stroke-dashoffset: -1000; opacity: 1; }
+        67%,100% { stroke-dashoffset: -1000; opacity: 0; }
+      }
+      @keyframes echo {
+        0%,65% { transform: scale(.6); opacity: 0; }
+        68% { opacity: .9; }
+        96%,100% { transform: scale(2.2); opacity: 0; }
+      }
+      @keyframes bloom {
+        0%,55%,94%,100% { opacity: .27; }
+        65% { opacity: .84; }
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal, .echo, .highlight { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#canvas)">
+    <rect width="1080" height="240" fill="url(#night)"/>
+    <ellipse cx="659" cy="83" rx="306" ry="257" fill="url(#aqua)"/>
+    <ellipse cx="999" cy="168" rx="290" ry="265" fill="url(#indigo)"/>
+    <rect x="482" width="598" height="240" fill="url(#grid)"/>
+    <circle class="echo" cx="66" cy="75" r="9" fill="none" stroke="#45ecc9" opacity="0"/>
+    <circle cx="66" cy="75" r="12" fill="#46ecca" opacity=".12"/>
+    <circle cx="66" cy="75" r="6" fill="#4af0bf"/>
+    <text x="91" y="82" font-family="Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="bold" letter-spacing="2.6" fill="#65efd6">FULL-STACK DEVELOPER</text>
+    <text x="52" y="166" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="69" letter-spacing="-3" fill="#f4f8ff">Sofiane Belhia</text>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#trace" stroke="url(#spectrum)" stroke-width="10" filter="url(#blur)" opacity=".46"/>
+      <use href="#trace" stroke="url(#spectrum)" stroke-width="4"/>
+      <path pathLength="1000" d="M498 128 H579 Q589 128 598 116 Q607 104 616 116 Q624 128 633 128 H652 L669 148 L694 47 L718 191 L740 108 L754 128 H770 C784 128 788 98 808 98 C828 98 832 128 847 128 H873" stroke="white" class="signal" stroke-width="6"/>
+      <use href="#brackets" stroke="url(#code)" stroke-width="16" filter="url(#blur)" opacity=".27" class="highlight"/>
+      <use href="#brackets" stroke="url(#code)" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

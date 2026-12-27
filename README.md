@@ -1,10 +1,28 @@
-# Sofiane Belhia
+<p align="center">
+  <img src="./assets/profile.svg" width="100%" alt="Sofiane Belhia — Full-stack developer">
+</p>
 
-**Full-stack developer** · Algeria (UTC+1) · Open to remote roles and freelance projects
+<p align="center">
+  <strong>Open to remote roles and freelance projects</strong> · Algeria (UTC+1)
+</p>
 
-I build scheduling tools, dashboards and multilingual websites with **React, Next.js, TypeScript, Supabase and PostgreSQL**.
+<p align="center">
+  I build scheduling tools, dashboards and multilingual websites with React, Next.js and Supabase.
+</p>
 
-[Email me](mailto:sofianemekkibelhia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sofiane-belhia/) · [Live feedback dashboard](https://hybridemotiondz.netlify.app/clients) · [Live coaching site](https://toji-coaching.netlify.app/)
+<p align="center">
+  <a href="mailto:sofianemekkibelhia@gmail.com">Email me</a> ·
+  <a href="https://www.linkedin.com/in/sofiane-belhia/">LinkedIn</a> ·
+  <a href="https://hybridemotiondz.netlify.app/clients">Live feedback dashboard</a> ·
+  <a href="https://toji-coaching.netlify.app/">Live coaching site</a>
+</p>
+
+## Tech stack
+
+<p align="center">
+  <img src="./assets/frontend.svg" alt="React, TypeScript, JavaScript, Tailwind CSS and Next.js">
+  <img src="./assets/tools.svg" alt="Node.js, Supabase, PostgreSQL, Vite and Git">
+</p>
 
 ## Selected work
 
