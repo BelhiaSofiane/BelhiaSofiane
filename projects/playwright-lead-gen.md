@@ -8,6 +8,14 @@ A person looking for a flat and an owner offering one might use almost the same 
 
 I built Playwright Lead Gen to bring those decisions into one workspace. I shared it with real estate agents, who tested it and gave me positive feedback.
 
+## Try the demo
+
+**[Open the interactive workspace ↗](https://playwright-lead-gen.sofianebelhia150.workers.dev/)**
+
+Start with Lyna Benali’s two posts. Compare the wording, merge the duplicate and schedule a callback. Then run a demo scan to bring in more leads.
+
+The browser demo uses 18 fictional posts with prepared translations and intent labels. It simulates the Windows app’s workflow without connecting to Facebook, placing calls or sending messages. Refresh to clear your changes.
+
 ## A day in the app
 
 An agent opens **Prospects** and sees due callbacks first. The app collects posts from Facebook groups and sorts them into requests and offers. The agent can check the original wording before acting.

@@ -13,8 +13,8 @@
 <p align="center">
   <a href="mailto:sofianemekkibelhia@gmail.com">Email me</a> ·
   <a href="https://www.linkedin.com/in/sofiane-belhia/">LinkedIn</a> ·
-  <a href="https://github.com/BelhiaSofiane/BelhiaSofiane/blob/main/projects/playwright-lead-gen.md">Real estate case study</a> ·
-  <a href="#live-demos">Explore 7 live demos ↓</a>
+  <a href="https://playwright-lead-gen.sofianebelhia150.workers.dev/">Try Playwright Lead Gen</a> ·
+  <a href="#live-demos">Explore 8 live demos ↓</a>
 </p>
 
 ## Featured project
@@ -25,7 +25,9 @@ I built a Windows app that helps Algerian real estate agents find people looking
 
 **Real estate agents tested the app and gave me positive feedback.** The interface supports French, Arabic and English.
 
-**Python · Playwright · SQLite** &nbsp; · &nbsp; [Read the case study →](https://github.com/BelhiaSofiane/BelhiaSofiane/blob/main/projects/playwright-lead-gen.md)
+**Python · Playwright · SQLite**
+
+**[Try the interactive demo ↗](https://playwright-lead-gen.sofianebelhia150.workers.dev/)** · [Read the case study](https://github.com/BelhiaSofiane/BelhiaSofiane/blob/main/projects/playwright-lead-gen.md)
 
 ## Tech stack
 
@@ -36,8 +38,9 @@ I built a Windows app that helps Algerian real estate agents find people looking
 
 ## Live demos
 
-| Live demo ↗ | What to try | Source code |
+| Live demo ↗ | What to try | Code or case study |
 | --- | --- | --- |
+| **[Playwright Lead Gen](https://playwright-lead-gen.sofianebelhia150.workers.dev/)** | Simulate a scan, compare fictional posts and schedule a callback. | [Case study](https://github.com/BelhiaSofiane/BelhiaSofiane/blob/main/projects/playwright-lead-gen.md) |
 | **[SmileCare · Dental clinic](https://dentist-clinic.sofianebelhia150.workers.dev/)** | Switch between admin and front desk, then follow the waiting room queue with fictional patients. | [React + Supabase](https://github.com/BelhiaSofiane/Dentist-Clinic) |
 | **[HybridEmotion DZ](https://hybridemotiondz.sofianebelhia150.workers.dev/clients)** | Filter 12 sample reviews by city or sentiment and export a PDF report. | [React + Node.js](https://github.com/BelhiaSofiane/hybridemotiondz) |
 | **[Toji Coaching](https://toji-coaching.sofianebelhia150.workers.dev/)** | Compare coaching plans in French, English or right-to-left Arabic. | [React + i18next](https://github.com/BelhiaSofiane/Toji-Coaching) |
