@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Sofiane Belhia — Full-stack developer">
+  <a href="https://sofiane-belhia.sofianebelhia150.workers.dev/"><img src="./assets/profile.svg" width="100%" alt="Sofiane Belhia — Full-stack developer. Open my portfolio"></a>
+</p>
+
+<p align="center">
+  <a href="https://sofiane-belhia.sofianebelhia150.workers.dev/"><img src="./assets/portfolio.svg" width="256" height="52" alt="View my portfolio ↗"></a>
 </p>
 
 <p align="center">
@@ -70,4 +74,4 @@ A review like *“Service mli7, mais la livraison était en retard”* praises t
 
 **Planning a freelance project?** Tell me who it’s for, what they need to do and your target date.
 
-[sofianemekkibelhia@gmail.com](mailto:sofianemekkibelhia@gmail.com)
+[sofianemekkibelhia@gmail.com](mailto:sofianemekkibelhia@gmail.com) · **[View my portfolio ↗](https://sofiane-belhia.sofianebelhia150.workers.dev/)**
